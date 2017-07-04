@@ -10,7 +10,7 @@
 
   /api/courses/v2/certificates/count/
 
-  /api/courses/v2/certificates/count/{<course_organization>+<course_name>+<course_run>}
+  /api/courses/v2/certificates/count/{<course_organization>+<course_name>+<course_run>}/
   
 * **Method:**
   
@@ -88,7 +88,7 @@
 
   /api/courses/v2/certificates/detail/
 
-  /api/courses/v2/certificates/detail/{<course_organization>}+{<course_name>}+{<course_run>}
+  /api/courses/v2/certificates/detail/{<course_organization>}+{<course_name>}+{<course_run>}/
   
 * **Method:**
   
@@ -169,7 +169,7 @@
 
 * **URL**
 
-  /api/courses/v2/courses
+  /api/courses/v2/courses/
  
 * **Method:**
   
@@ -256,9 +256,9 @@
 
 * **URL**
 
-  /api/courses/v2/detail
+  /api/courses/v2/detail/
 
-  /api/courses/v2/detail/{<course_organization>}+{<course_name>}+{<course_run>}
+  /api/courses/v2/detail/{<course_organization>}+{<course_name>}+{<course_run>}/
  
 * **Method:**
   
@@ -432,7 +432,7 @@
 
   /api/courses/v2/discussions/courses/
 
-  /api/courses/v2/discussions/courses/{<course_organization>}+{<course_name>}+{<course_run>}
+  /api/courses/v2/discussions/courses/{<course_organization>}+{<course_name>}+{<course_run>}/
  
 * **Method:**
   
@@ -505,7 +505,7 @@
 
   /api/courses/v2/discussions/students/
 
-  /api/courses/v2/discussions/students/{<student_id>}
+  /api/courses/v2/discussions/students/{<student_id>}/
  
 * **Method:**
   
@@ -578,7 +578,7 @@
 
   /api/courses/v2/grades/courses/
 
-  /api/courses/v2/grades/courses/{<course_organization>}+{<course_name>}+{<course_run>}
+  /api/courses/v2/grades/courses/{<course_organization>}+{<course_name>}+{<course_run>}/
  
 * **Method:**
   
@@ -672,7 +672,7 @@
 
   /api/courses/v2/grades/students/
 
-  /api/courses/v2/grades/students/{<student_id>}
+  /api/courses/v2/grades/students/{<student_id>}/
  
 * **Method:**
   
